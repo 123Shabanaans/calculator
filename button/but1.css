@@ -1,0 +1,41 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+.arrow-button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    display: inline-flex;
+    align-items: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    position: relative;
+}
+
+.arrow-button:hover {
+    background-color: #0056b3;
+    color: #ffffff;
+}
+
+.arrow-button::after {
+    content: '\2192'; /* Unicode for right arrow */
+    margin-left: 10px;
+    font-size: 16px;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.arrow-button:hover::after {
+    color: #ffffff; /* Change arrow color on hover */
+}
+
